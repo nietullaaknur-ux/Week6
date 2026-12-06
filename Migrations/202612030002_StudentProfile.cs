@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
-using Week5.Data;
-namespace Week5.Migrations;
+using Week6.Data;
+namespace Week6.Migrations;
 [DbContext(typeof(AppDbContext))]
 [Migration("202612030002_StudentProfile")]
 public class StudentProfile : Migration {

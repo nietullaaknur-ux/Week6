@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-namespace Week5.Models;
+namespace Week6.Models;
 public class Student {
  public int Id {get;set;}
  [Required, StringLength(100)] public string FirstName {get;set;} = "";

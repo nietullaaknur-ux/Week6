@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using Week5.Models;
-namespace Week5.Data;
+using Week6.Models;
+namespace Week6.Data;
 public class AppDbContext(DbContextOptions<AppDbContext> options) : IdentityDbContext<ApplicationUser>(options) {
  protected override void OnModelCreating(ModelBuilder builder) {
   base.OnModelCreating(builder);

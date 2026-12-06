@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Week5.Models;
-namespace Week5.Controllers;
+using Week6.Models;
+namespace Week6.Controllers;
 public class AccountController(UserManager<ApplicationUser> users, SignInManager<ApplicationUser> signIn, ILogger<AccountController> logger) : Controller {
  [AllowAnonymous, HttpGet] public IActionResult Register() => View();
  [AllowAnonymous, HttpPost, ValidateAntiForgeryToken] public async Task<IActionResult> Register(RegisterViewModel model) {
